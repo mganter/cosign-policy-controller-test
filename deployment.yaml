@@ -24,4 +24,4 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: ghcr.io/mganter/cosign-policy-controller-test:latest
+          image: ghcr.io/mganter/cosign-policy-controller-test@sha256:c96ad034a6568eec4e8c77f92c90b88d8d69f7bd31e60a9fc4d93800aec75fc9
