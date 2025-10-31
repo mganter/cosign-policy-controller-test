@@ -1,0 +1,14 @@
+apiVersion: policy.sigstore.dev/v1alpha1
+kind: ClusterImagePolicy
+metadata:
+  name: cip-key-secret
+spec:
+  images:
+    - glob: "ghcr.io/mganter/**"
+  authorities:
+    - keyless:
+        url: https://fulcio.sigstore.dev
+        identities:
+          - issuer: "https//token.actions.githubusercontent.com"
+            subjectRegExp: "^https://github.com/mganter/cosign-policy-controller-test"
+  mode: enforce
